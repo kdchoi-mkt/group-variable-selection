@@ -1,0 +1,17 @@
+# Estimators
+numpy>=1.26,<3
+pandas>=2.2
+scipy>=1.12
+statsmodels>=0.14.4
+tqdm>=4.66
+
+# Notebook and execution
+matplotlib>=3.8
+ipykernel>=6.29
+nbformat>=5.9
+nbclient>=0.10
+
+# Optional interactive plots and track=True
+plotly>=6
+ipywidgets>=8
+anywidget>=0.9
